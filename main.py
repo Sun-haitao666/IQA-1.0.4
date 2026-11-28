@@ -993,9 +993,9 @@ class ColorChemistry(QMainWindow):
         try:
             if event.inaxes:
                 if self.yuyan=='chinese':
-                    self.ui.label_53.setText(f'坐标: (x:{event.xdata:.2f}, y:{event.ydata:.2f})')
+                    self.ui.label_53.setText(f'坐标: (x:{event.xdata:.3f}, y:{event.ydata:.3f})')
                 else:
-                    self.ui.label_53.setText(f'Coordinate: (x:{event.xdata:.2f}, y:{event.ydata:.2f})')
+                    self.ui.label_53.setText(f'Coordinate: (x:{event.xdata:.3f}, y:{event.ydata:.3f})')
         except:
             pass
 
